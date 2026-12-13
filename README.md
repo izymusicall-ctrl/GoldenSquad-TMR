@@ -7,7 +7,13 @@ The TechnoMagic RPG modpack for the [GoldenSquad launcher](https://github.com/iz
 
 ## Updating the pack
 
-Change the pack in the Prism Launcher instance "GoldenSquad TMR", then:
+Just change the pack in the Prism Launcher instance "GoldenSquad TMR": drop a mod into `mods`, delete one, edit a config. `autopublish.py` runs in the background from login, and about 30 seconds after the last change it copies the pack here, commits and pushes. Players get the update the next time they press Play.
+
+- It watches `mods`, `config`, `defaultconfigs` and `kubejs` of the instance. A batch of changes (copying ten mods) becomes one commit, named after the mods added and removed.
+- Without network the commit waits and is pushed every 5 minutes until GitHub takes it.
+- Its log is `autopublish.log`. It starts from `~/.config/autostart/goldensquad-autopublish.desktop`; `./autopublish.py --once` publishes right away and exits.
+
+By hand, it is:
 
 ```sh
 ./make_pack.py
@@ -16,7 +22,7 @@ git commit -m "Update pack"
 git push
 ```
 
-`make_pack.py` replaces `minecraft/` with a fresh copy from the instance and rewrites `pack.json`. It leaves out disabled mods (`*.disabled`), config backups (`*.bak`) and Prism's `mods/.index`. Saves, options, logs and screenshots are never part of the pack.
+`make_pack.py` brings `minecraft/` in line with the instance and rewrites `pack.json`. It leaves out disabled mods (`*.disabled`), backups (`*.bak`), Prism's `mods/.index`, and files the game writes while it runs: JEI's per-world bookmarks, Ars Nouveau's search index, Simple Voice Chat's name cache. Saves, options, logs and screenshots are never part of the pack.
 
 ## What the launcher does with a player's files
 

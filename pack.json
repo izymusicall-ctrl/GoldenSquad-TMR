@@ -1023,31 +1023,6 @@
       "sha1": "ec11431a1c74e04054699354e0a1a7f95f6a0a2a"
     },
     {
-      "path": "config/ars_nouveau/search_index/_2m.cfe",
-      "size": 390,
-      "sha1": "d089168574bb2be41f18b80d55f1c3c524a4e59e"
-    },
-    {
-      "path": "config/ars_nouveau/search_index/_2m.cfs",
-      "size": 66534,
-      "sha1": "820f649d918c9dfcb8f35733bbba45257c355b5a"
-    },
-    {
-      "path": "config/ars_nouveau/search_index/_2m.si",
-      "size": 321,
-      "sha1": "03da2fe5e7d1621a5efbedb4deaac9d67221de54"
-    },
-    {
-      "path": "config/ars_nouveau/search_index/segments_2n",
-      "size": 157,
-      "sha1": "658682d04ad4ab743367f41b200509d0a52aaad8"
-    },
-    {
-      "path": "config/ars_nouveau/search_index/write.lock",
-      "size": 0,
-      "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
-    },
-    {
       "path": "config/ars_nouveau/wololo.toml",
       "size": 845,
       "sha1": "248fda0e5ac3595847a5d9b258cb65a7cd96be9c"
@@ -1171,11 +1146,6 @@
       "path": "config/brandon3055/contributors.json",
       "size": 5897,
       "sha1": "79e7344d9a6e3a0991028acd300c63a715409102"
-    },
-    {
-      "path": "config/brandon3055/contributors.json.etag",
-      "size": 13,
-      "sha1": "266dceaf9f2c163b1f9e82c74ba3b613de9e0a6d"
     },
     {
       "path": "config/brandon3055/hud_settings.json",
@@ -1598,21 +1568,6 @@
       "sha1": "e8b195526ded143c1666adfab8f11f4015c5c911"
     },
     {
-      "path": "config/jei/world/local/New World/bookmarks.json",
-      "size": 124,
-      "sha1": "25989c6b6306448e785bd29f14535380f557dbeb"
-    },
-    {
-      "path": "config/jei/world/local/New World/lookupHistory.json",
-      "size": 603,
-      "sha1": "1e3a1f3c920f6f28dee774b8568d234789de258e"
-    },
-    {
-      "path": "config/jei/world/local/зкшіьеуіе2126/lookupHistory.json",
-      "size": 2158,
-      "sha1": "c9ec5642a77ce3c3ebe094263bf4a8048e7bf8bc"
-    },
-    {
       "path": "config/jei_mekanism_multiblocks-client.toml",
       "size": 2056,
       "sha1": "5c1639a74ecec665db352602c8f25c533ae324c2"
@@ -1866,11 +1821,6 @@
       "path": "config/voicechat/translations.properties",
       "size": 1168,
       "sha1": "51ed6d74ce390b2219a85fb3cfdad19c85039d79"
-    },
-    {
-      "path": "config/voicechat/username-cache.json",
-      "size": 2,
-      "sha1": "bf21a9e8fbc5a3846fb05b4fa0859e0917b2202f"
     },
     {
       "path": "config/voicechat/voicechat-client.properties",

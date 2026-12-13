@@ -1,8 +1,0 @@
-[
-  {"version":1},
-  {"ingredient":{"id":"tconstruct:seared_table"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"tconstruct:ingot_cast"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"thaumcraft:elemental_pick","components":"{\"minecraft:custom_data\":{infench:[{id:4s,lvl:1s},{id:3s,lvl:2s}]}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"cyclic:compressed_cobblestone"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:cobblestone"},"type":"item_stack","bookmarkType":"INGREDIENT"}
-]
