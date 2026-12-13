@@ -1,0 +1,449 @@
+{
+  "format": 2,
+  "chapters": [
+    {
+      "id": "cb03f516",
+      "title": "Начало",
+      "icon": {
+        "id": "minecraft:oak_log",
+        "count": 1
+      },
+      "quests": [
+        {
+          "id": "q608d511",
+          "title": "Дерево",
+          "description": "Вам потрінбо нарубити трохи дерева, щоб починати своє проходження.",
+          "icon": {
+            "id": "minecraft:oak_log",
+            "count": 1
+          },
+          "x": 12,
+          "y": -132,
+          "shape": "circle",
+          "tasks": [
+            {
+              "type": "mine",
+              "target": "minecraft:oak_log",
+              "count": 12
+            }
+          ],
+          "rewards": []
+        },
+        {
+          "id": "q8937223",
+          "title": "Кам'яна обнова",
+          "description": "Добутье камню і зробіть з нього інструменти.",
+          "x": 72,
+          "y": -132,
+          "requires": [
+            "qce4fca6"
+          ],
+          "tasks": [
+            {
+              "type": "mine",
+              "target": "minecraft:stone",
+              "count": 12
+            }
+          ],
+          "rewards": []
+        },
+        {
+          "id": "q736b44a",
+          "title": "Предмет на якому крафтять",
+          "description": "Скрафтіть верстак, щоб дальше можна було робити початкові предмети.",
+          "icon": {
+            "id": "minecraft:crafting_table",
+            "count": 1
+          },
+          "x": -36,
+          "y": -162,
+          "requires": [
+            "q608d511"
+          ],
+          "tasks": [
+            {
+              "type": "craft",
+              "target": "minecraft:crafting_table"
+            }
+          ],
+          "rewards": []
+        },
+        {
+          "id": "qce4fca6",
+          "title": "Перші інструменти",
+          "description": "скрафтіть собі кайло для дубування.",
+          "icon": {
+            "id": "minecraft:wooden_pickaxe",
+            "count": 1
+          },
+          "x": 24,
+          "y": -198,
+          "requires": [
+            "q736b44a"
+          ],
+          "tasks": [
+            {
+              "type": "item",
+              "target": "minecraft:wooden_pickaxe"
+            }
+          ],
+          "rewards": []
+        },
+        {
+          "id": "q9e770a2",
+          "title": "Камінь точить залізо",
+          "description": "Найдіть жилізну жилу і добутье.",
+          "icon": {
+            "id": "minecraft:iron_ore",
+            "count": 1
+          },
+          "x": 174,
+          "y": -102,
+          "requires": [
+            "q63790ff"
+          ],
+          "tasks": [
+            {
+              "type": "mine",
+              "target": "minecraft:iron_ore",
+              "count": 16
+            }
+          ],
+          "rewards": []
+        },
+        {
+          "id": "q63790ff",
+          "title": "Кам'яна кайло",
+          "description": "Скрафтіть собі кайло.",
+          "x": 114,
+          "y": -186,
+          "requires": [
+            "q8937223"
+          ],
+          "tasks": [
+            {
+              "type": "item",
+              "target": "minecraft:stone_pickaxe"
+            }
+          ],
+          "rewards": []
+        },
+        {
+          "id": "qfd64188",
+          "title": "Жилізо і ручка",
+          "description": "Скрафтіть собі зилізне кайло.",
+          "x": 228,
+          "y": -192,
+          "requires": [
+            "q9e770a2",
+            "qa429ab1"
+          ],
+          "tasks": [
+            {
+              "type": "craft",
+              "target": "minecraft:iron_pickaxe"
+            }
+          ],
+          "rewards": []
+        },
+        {
+          "id": "qd725b4c",
+          "title": "Скринька",
+          "description": "Скрафтіть собі скринню, щоб мати де зберігати ресурси.",
+          "icon": {
+            "id": "minecraft:chest",
+            "count": 1
+          },
+          "x": -36,
+          "y": -84,
+          "requires": [
+            "q736b44a"
+          ],
+          "tasks": [
+            {
+              "type": "craft",
+              "target": "minecraft:chest"
+            }
+          ],
+          "rewards": []
+        },
+        {
+          "id": "q4c7d05b",
+          "title": "Мисливець",
+          "description": "скрафтіть собі меч для захисту своєї шкури.",
+          "icon": {
+            "id": "minecraft:wooden_sword",
+            "count": 1
+          },
+          "x": 24,
+          "y": -264,
+          "requires": [
+            "qce4fca6"
+          ],
+          "tasks": [
+            {
+              "type": "craft",
+              "target": "minecraft:wooden_sword"
+            }
+          ],
+          "rewards": []
+        },
+        {
+          "id": "qa429ab1",
+          "title": "Камянна пічь",
+          "description": "зробіть собі пічку для переплавки.",
+          "x": 72,
+          "y": -66,
+          "requires": [
+            "q8937223"
+          ],
+          "tasks": [
+            {
+              "type": "craft",
+              "target": "minecraft:furnace"
+            }
+          ],
+          "rewards": []
+        },
+        {
+          "id": "q112cc0f",
+          "title": "Перша їжа",
+          "description": "убийте рандомного моба для получення їжі",
+          "x": -36,
+          "y": -264,
+          "requires": [
+            "q4c7d05b"
+          ],
+          "tasks": [
+            {
+              "type": "kill",
+              "target": "minecraft:pig"
+            },
+            {
+              "type": "kill",
+              "target": "minecraft:cow"
+            },
+            {
+              "type": "kill",
+              "target": "minecraft:sheep",
+              "count": 3
+            }
+          ],
+          "rewards": []
+        },
+        {
+          "id": "q3625a14",
+          "title": "Спи моя радість засни",
+          "description": "Спи моя радість засни в моргу погасли вогні мухи над ними жужать а трупи над ними лежать.... скрафтіть ліжко і поспіть.",
+          "x": 36,
+          "y": -24,
+          "requires": [
+            "q736b44a",
+            "q608d511",
+            "q4c7d05b"
+          ],
+          "tasks": [
+            {
+              "type": "item",
+              "target": "minecraft:white_bed"
+            }
+          ],
+          "rewards": []
+        },
+        {
+          "id": "q2c7cb1a",
+          "title": "Ооо даймонд",
+          "description": "вам потрібно добути діамантики щоб прусуватися далі.",
+          "icon": {
+            "id": "minecraft:diamond",
+            "count": 1
+          },
+          "x": 294,
+          "y": -192,
+          "requires": [
+            "qfd64188"
+          ],
+          "any_task": true,
+          "tasks": [
+            {
+              "type": "mine",
+              "target": "minecraft:diamond_ore",
+              "count": 3
+            },
+            {
+              "type": "item",
+              "target": "minecraft:deepslate_diamond_ore",
+              "count": 3
+            }
+          ],
+          "rewards": []
+        }
+      ]
+    },
+    {
+      "id": "cd7001c5",
+      "title": "Новий век",
+      "icon": {
+        "id": "tconstruct:pickaxe",
+        "count": 1,
+        "components": {
+          "tconstruct:tool_data": {
+            "tic_persistent": {},
+            "tic_stats": {
+              "tconstruct:attack_speed": 1.32,
+              "tconstruct:mining_speed": 2.5,
+              "tconstruct:attack_damage": 3.75,
+              "tconstruct:harvest_tier": "minecraft:stone",
+              "tconstruct:durability": 75.0
+            },
+            "tic_broken": 0,
+            "tic_modifiers": [
+              {
+                "name": "tconstruct:pierce",
+                "level": 4
+              }
+            ],
+            "tic_materials": [
+              "tconstruct:bone",
+              "tconstruct:bone",
+              "tconstruct:bone"
+            ],
+            "Damage": 56,
+            "tic_volatile_data": {
+              "abilities": 1,
+              "upgrades": 3
+            }
+          }
+        }
+      },
+      "quests": []
+    },
+    {
+      "id": "c8b0f8f8",
+      "title": "Падение в ад",
+      "icon": {
+        "id": "minecraft:nether_bricks",
+        "count": 1
+      },
+      "quests": []
+    },
+    {
+      "id": "c44a527c",
+      "title": "Механимизация",
+      "icon": {
+        "id": "mekanism:basic_smelting_factory",
+        "count": 1
+      },
+      "quests": []
+    },
+    {
+      "id": "cd9e6cb4",
+      "title": "Начало магии",
+      "icon": {
+        "id": "thaumcraft:arcane_workbench",
+        "count": 1
+      },
+      "quests": []
+    },
+    {
+      "id": "cac3d31f",
+      "title": "Повна автоматизація",
+      "icon": {
+        "id": "ae2:controller",
+        "count": 1
+      },
+      "quests": []
+    },
+    {
+      "id": "c3ff7122",
+      "title": "Новие путишествие",
+      "icon": {
+        "id": "divinerpg:exposed_scorchalt",
+        "count": 1
+      },
+      "quests": []
+    },
+    {
+      "id": "cbb4d5c1",
+      "title": "Ботанический сад",
+      "icon": {
+        "id": "botania:cosmetic_botanist_emblem",
+        "count": 1
+      },
+      "quests": []
+    },
+    {
+      "id": "c37cbc66",
+      "title": "Конец ванилки",
+      "icon": {
+        "id": "minecraft:ender_eye",
+        "count": 1
+      },
+      "quests": []
+    },
+    {
+      "id": "c9724468",
+      "title": "Пчелиное бедствие",
+      "icon": {
+        "id": "forestry:scoop",
+        "count": 1
+      },
+      "quests": []
+    },
+    {
+      "id": "c6dda529",
+      "title": "Архимиля",
+      "icon": {
+        "id": "thaumcraft:metal_alchemical_advanced",
+        "count": 1
+      },
+      "quests": []
+    },
+    {
+      "id": "cf99e0e5",
+      "title": "Кровавое братство",
+      "icon": {
+        "id": "neovitae:ritual_ledger",
+        "count": 1
+      },
+      "quests": []
+    },
+    {
+      "id": "cac072c0",
+      "title": "Промилшеное приизводство",
+      "icon": {
+        "id": "gstechnologic:golden_me_controller",
+        "count": 1
+      },
+      "quests": []
+    },
+    {
+      "id": "c7cd60f5",
+      "title": "Геноцид",
+      "icon": {
+        "id": "draconicevolution:chaotic_sword",
+        "count": 1,
+        "components": {
+          "draconicevolution:module_entities": [],
+          "draconicevolution:config_properties": [],
+          "draconicevolution:provider_identity": [
+            14476432,
+            -1978580379,
+            -1210479988,
+            -1457382182
+          ]
+        }
+      },
+      "quests": []
+    },
+    {
+      "id": "c43fb9d4",
+      "title": "Дракони",
+      "icon": {
+        "id": "draconicevolution:dragon_heart",
+        "count": 1
+      },
+      "quests": []
+    }
+  ]
+}

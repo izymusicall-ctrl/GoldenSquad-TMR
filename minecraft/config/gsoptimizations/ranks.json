@@ -1,0 +1,47 @@
+{
+  "op_group": "admin",
+  "groups": [
+    {
+      "id": "owner",
+      "prefix": "&6&lВЛАСНИК",
+      "suffix": "",
+      "name_color": "#FFB347",
+      "chat_color": ""
+    },
+    {
+      "id": "admin",
+      "prefix": "&c&lАДМІН",
+      "suffix": "",
+      "name_color": "#FF7B7B",
+      "chat_color": ""
+    },
+    {
+      "id": "moderator",
+      "prefix": "&9&lМОДЕР",
+      "suffix": "",
+      "name_color": "#6FB6FF",
+      "chat_color": ""
+    },
+    {
+      "id": "helper",
+      "prefix": "&b&lХЕЛПЕР",
+      "suffix": "",
+      "name_color": "#5FDDD0",
+      "chat_color": ""
+    },
+    {
+      "id": "vip",
+      "prefix": "&a&lVIP",
+      "suffix": "",
+      "name_color": "#7BE08A",
+      "chat_color": ""
+    },
+    {
+      "id": "premium",
+      "prefix": "&d&lPREMIUM",
+      "suffix": " &d★",
+      "name_color": "#E58CFF",
+      "chat_color": ""
+    }
+  ]
+}

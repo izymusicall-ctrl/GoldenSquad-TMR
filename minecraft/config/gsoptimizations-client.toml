@@ -1,0 +1,5 @@
+[server]
+	#The server the main menu's "Join the server" button connects to (host or host:port).
+	address = "localhost:25565"
+	#Name of that server in the game (shown while connecting).
+	name = "GoldenSquad TMR"

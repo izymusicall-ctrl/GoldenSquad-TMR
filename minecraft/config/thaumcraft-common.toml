@@ -1,0 +1,80 @@
+[world]
+	#The % of normal ore amounts that will be spawned. For example 50 will spawn half
+	#the ores while 200 will spawn double. Default 100
+	# Default: 100
+	# Range: 1 ~ 500
+	oreDensity = 100
+	generateCinnabar = true
+	generateAmber = true
+	generateQuartz = true
+	generateCrystals = true
+	generateTrees = true
+	generateStructures = true
+	#The % chance of taint fibres spreading on a block tick.
+	#Setting this to 0 will effectively stop taint fibre spread.
+	# Default: 100.0
+	# Range: 0.0 ~ 100.0
+	taintSpreadRate = 100.0
+	#The range at which taint can spread from a taint seed.
+	#This value is only a base and will be modified by flux levels.
+	# Default: 32
+	# Range: 1 ~ 128
+	taintSpreadArea = 32
+	#Allow taintacles to spawn.
+	allowSpawnTaintacle = true
+	generateMagicForest = true
+	#Chance weight of the Magical Forest among warm and cool land biomes (vanilla biomes weigh ~10 each, 0-100)
+	# Default: 5
+	# Range: 0 ~ 100
+	biomeMagicalForestWeight = 5
+	#This key is used to keep track of which chunk have been generated/regenerated.
+	#Changing it will cause the regeneration code to run again, so only change it if you want it to happen.
+	#Useful to regen only one world feature at a time.
+	regenKey = "DEFAULT"
+	regenStructure = false
+	regenCinnabar = false
+	regenAmber = false
+	regenQuartz = false
+	regenCrystals = false
+	regenTrees = false
+	#Allow angry (brainy) zombies to spawn naturally.
+	allowSpawnAngryZombie = true
+	#Allow fire bats to spawn naturally.
+	allowSpawnFireBat = true
+	#Allow wisps to spawn naturally.
+	allowSpawnWisp = true
+	#Allow pechs to spawn naturally.
+	allowSpawnPech = true
+	#Allow eldritch guardians to spawn naturally.
+	allowSpawnElder = true
+	#Setting this to false will disable spawning champion mobs. Even when false they will still
+	#have a greatly reduced chance of spawning in certain dangerous places.
+	allowChampionMobs = true
+
+[misc]
+	#Setting this to true will make you get the recipe book for salis mundus without having to sleep first.
+	noSleep = false
+	#Setting this to true disables Warp, Taint spread and similar mechanics. You wuss.
+	wussMode = false
+	#Enables a version of the Thauminomicon in creative mode that grants you all the research when you first use it.
+	allowCheatSheet = false
+	#How many milliseconds passes between runic shielding recharge ticks.
+	#Lower values equals faster recharge. Minimum of 500.
+	# Default: 2000
+	# Range: 500 ~ 500000
+	shieldRecharge = 2000
+	#How many milliseconds passes after a shield has been reduced to zero
+	#before it can start recharging again. Minimum of 0.
+	# Default: 4000
+	# Range: 0 ~ 50000
+	shieldWait = 4000
+	#How much vis it costs to reacharge a single unit of shielding. Minimum of 0.
+	# Default: 1
+	# Range: 0 ~ 500
+	shieldCost = 1
+
+[graphics]
+	#Golems show emotes (a puff over the head) when they take a job.
+	showGolemEmotes = true
+	#This setting will disable certain thaumcraft shaders for those who experience FPS drops.
+	disableShaders = false

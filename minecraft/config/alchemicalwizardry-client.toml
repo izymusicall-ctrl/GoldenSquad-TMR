@@ -1,0 +1,22 @@
+[ClientSettings]
+	#Alchemy (reagent) HUD: pixels right of the screen's centre
+	# Default: 50
+	# Range: -10000 ~ 10000
+	AlchemyHUDxOffset = 50
+	#Alchemy HUD vertical offset in 1.7.10's corner layout; the reagent HUD here sits above the hotbar
+	# Default: 2
+	# Range: -10000 ~ 10000
+	AlchemyHUDyOffset = 2
+	#LP bar centre, pixels from the left
+	# Default: 12
+	# Range: -10000 ~ 10000
+	LPHUDxOffset = 12
+	#LP bar centre, pixels from the top
+	# Default: 75
+	# Range: -10000 ~ 10000
+	LPHUDyOffset = 75
+	"Display Ritual Animation" = true
+
+[WimpySettings]
+	#Off: Bound Armour is drawn as flat armour
+	UseFancyBoundArmour = true

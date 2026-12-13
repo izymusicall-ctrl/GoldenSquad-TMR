@@ -1,0 +1,23 @@
+[worlds]
+	#Side of a personal world in blocks (the border is a square of this size around the spawn).
+	# Default: 1500
+	# Range: 64 ~ 30000
+	worldSize = 1500
+	#New worlds get a random centre within +-spread blocks, so every world has different terrain.
+	# Default: 200000
+	# Range: 10000 ~ 20000000
+	spread = 200000
+	#Remove ores of every mod from personal worlds (players mine in the normal overworld).
+	removeOres = true
+	#Invites expire after this many hours.
+	# Default: 72
+	# Range: 1 ~ 8760
+	inviteHours = 72
+
+[performance]
+	#Unload personal worlds with no players in them (worlds with force-loaded chunks stay loaded).
+	unloadIdleWorlds = true
+	#How long a world must be empty before it is unloaded.
+	# Default: 120
+	# Range: 10 ~ 86400
+	idleSeconds = 120

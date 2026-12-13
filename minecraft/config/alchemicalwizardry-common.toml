@@ -1,0 +1,276 @@
+["Dungeon Loot Chances"]
+	#Dungeon chest weight × 5
+	# Default: 30
+	# Range: 0 ~ 10000
+	standardBindingAgent = 30
+	#Dungeon chest weight × 5
+	# Default: 20
+	# Range: 0 ~ 10000
+	mundanePowerCatalyst = 20
+	#Dungeon chest weight × 5
+	# Default: 10
+	# Range: 0 ~ 10000
+	averagePowerCatalyst = 10
+	#Dungeon chest weight × 5
+	# Default: 5
+	# Range: 0 ~ 10000
+	greaterPowerCatalyst = 5
+	#Dungeon chest weight × 5
+	# Default: 20
+	# Range: 0 ~ 10000
+	mundaneLengtheningCatalyst = 20
+	#Dungeon chest weight × 5
+	# Default: 10
+	# Range: 0 ~ 10000
+	averageLengtheningCatalyst = 10
+	#Dungeon chest weight × 5
+	# Default: 5
+	# Range: 0 ~ 10000
+	greaterLengtheningCatalyst = 5
+
+[meteor]
+	doMeteorsDestroyBlocks = true
+	diamondMeteor = ["oreDiamond", "100", "oreEmerald", "75", "oreCinnabar", "200", "oreAmber", "200"]
+	# Default: 5
+	# Range: 0 ~ 64
+	diamondMeteorRadius = 5
+	stoneBlockMeteor = ["oreCoal", "150", "oreApatite", "50", "oreIron", "50"]
+	# Default: 16
+	# Range: 0 ~ 64
+	stoneMeteorRadius = 16
+	ironBlockMeteor = ["oreIron", "400", "oreGold", "30", "oreCopper", "200", "oreTin", "140", "oreSilver", "70", "oreLead", "80", "oreLapis", "60", "oreRedstone", "100"]
+	# Default: 7
+	# Range: 0 ~ 64
+	ironBlockMeteorRadius = 7
+	netherStarMeteor = ["oreDiamond", "150", "oreEmerald", "100", "oreQuartz", "250", "oreSunstone", "5", "oreMoonstone", "50", "oreIridium", "5", "oreCertusQuartz", "150"]
+	# Default: 3
+	# Range: 0 ~ 64
+	netherStarMeteorRadius = 3
+
+[oreCrushing]
+	#Ores the Earth melee spell may grind into dust
+	allowedOres = ["iron", "gold", "copper", "tin", "lead", "silver", "osmium"]
+
+[WimpySettings]
+	#The Sacrificial Knife becomes the Sacrificial Orb
+	IDontLikeFun = false
+	#Respawn with 5 minutes of Soul Fray
+	RespawnWithDebuff = true
+	#Unused in 1.7.10 too
+	causeHungerWithRegen = true
+	#Unused in 1.7.10 too
+	causeHungerChatMessage = true
+	#Stops the Bound Pickaxe, Axe and Shovel digging an area on right-click
+	disableBoundToolsRightClick = false
+
+["Ritual Blacklist"]
+	"Ritual of the Full Spring" = false
+	"Serenade of the Nether" = false
+	"Ritual of the Green Grove" = false
+	"Interdiction Ritual" = false
+	"Ritual of Containment" = false
+	"Ritual of Binding" = false
+	"Ritual of Unbinding" = false
+	"Ritual of the High Jump" = false
+	"Ritual of Magnetism" = false
+	"Ritual of the Crusher" = false
+	"Ritual of Speed" = false
+	"Ritual of the Shepherd" = false
+	"Well of Suffering" = false
+	"Ritual of Regeneration" = false
+	"Ritual of the Feathered Knife" = false
+	"Call of the Zephyr" = false
+	"Reap of the Harvest Moon" = false
+	"Ward of Sacrosanctity" = false
+	"Veil of Evil" = false
+	"Requiem of the Satiated Stomach" = false
+	"Dome of Supression" = false
+	"Ballad of Alchemy" = false
+	"Aura of Expulsion" = false
+	"Focus of the Ellipsoid" = false
+	"Song of Evaporation" = false
+	"Rhythm of the Beating Anvil" = false
+	"Orchestra of the Phantom Hands" = false
+	"Ritual of the Feathered Earth" = false
+	"Ritual of Gaia's Transformation" = false
+	"Reverence of the Condor" = false
+	"Mark of the Falling Tower" = false
+	"Cry of the Eternal Soul" = false
+	"Birth of the Bastion" = false
+	"Convocation of the Damned" = false
+	"Symmetry of the Omega" = false
+	"Duet of the Fused Souls" = false
+
+	["Ritual Blacklist".Weak]
+		Night = false
+		Resistance = false
+		Thunderstorm = false
+		Zombie = false
+
+["Alchemy Potion Blacklist"]
+	Regeneration = false
+	"Night Vision" = false
+	"Fire Resistance" = false
+	"Water Breathing" = false
+	"Move Speed" = false
+	"Instant Health" = false
+	Poison = false
+	Blindness = false
+	Weakness = false
+	Strength = false
+	"Jump Boost" = false
+	Slowness = false
+	"Mining Speed" = false
+	Drowning = false
+	Invisibility = false
+	Resistance = false
+	Saturation = false
+	"Health Boost" = false
+	Absorption = false
+	Boost = false
+	Flight = false
+	Reciprocation = false
+	"Planar Binding" = false
+	"Soul Fray" = false
+	"Soul Harden" = false
+	Deafness = false
+
+["Teleposer Blacklist"]
+	#Stops specified blocks from being teleposed (modid:blockname), on top of the teleposer_blacklist block tag.
+	Blacklist = []
+
+["Demon Configs"]
+	# Default: 25
+	# Range: 0 ~ 100000
+	"Building Grid Delay" = 25
+	# Default: 10
+	# Range: 0 ~ 100000
+	"Road Grid Delay" = 10
+	# Default: 40
+	# Range: 0 ~ 100000
+	"Demon Hoard Delay" = 40
+	# Default: 0.3
+	# Range: 0.0 ~ 1.0
+	"Demon Road Chance" = 0.3
+	# Default: 0.6
+	# Range: 0.0 ~ 1.0
+	"Demon House Chance" = 0.6
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	"Demon Portal Chance" = 0.5
+	# Default: 0.8
+	# Range: 0.0 ~ 1.0
+	"Demon Hoard Chance" = 0.8
+	# Default: 0.1
+	# Range: 0.0 ~ 1000.0
+	"Portal Tick Rate" = 0.1
+	canRoadGoDown = true
+	tunnelIfObstructed = false
+	createBridgeInAirIfObstructed = false
+	# Default: 100
+	# Range: 0 ~ 100000
+	demonGridSpaceLimit = 100
+	# Default: 100
+	# Range: 0 ~ 100000
+	demonHoardLimit = 100
+	#Unused in 1.7.10 too
+	IsDemonRitualCreativeOnly = false
+
+["Lp Costs"]
+	# Default: 50
+	# Range: > 0
+	"Air Sigil" = 50
+	# Default: 10
+	# Range: > 0
+	"Sigil of the Blood Lamp" = 10
+	# Default: 500
+	# Range: > 0
+	"Harvest Goddess Sigil" = 500
+	# Default: 1000
+	# Range: > 0
+	"Lava Sigil" = 1000
+	# Default: 200
+	# Range: > 0
+	"Sigil of Elemental Affinity" = 200
+	# Default: 200
+	# Range: > 0
+	"Sigil of Ender Severance" = 200
+	# Default: 150
+	# Range: > 0
+	"Sigil of the Green Grove" = 150
+	# Default: 250
+	# Range: > 0
+	"Sigil of Haste" = 250
+	# Default: 50
+	# Range: > 0
+	"Sigil of Magnetism" = 50
+	# Default: 400
+	# Range: > 0
+	"Sigil of Suppression" = 400
+	# Default: 100
+	# Range: > 0
+	"Sigil of the Phantom Bridge" = 100
+	# Default: 100
+	# Range: > 0
+	"Sigil of the Fast Miner" = 100
+	# Default: 250
+	# Range: > 0
+	"Sigil of the Whirlwind" = 250
+	# Default: 200
+	# Range: > 0
+	"Sigil of Compression" = 200
+	# Default: 50
+	# Range: > 0
+	"Void Sigil" = 50
+	# Default: 100
+	# Range: > 0
+	"Water Sigil" = 100
+	#For rituals, the first number indicates the activation cost while the second indicates the refresh cost
+	"Ritual of the Full Spring" = [500, 25]
+	"Serenade of the Nether" = [10000, 500]
+	"Ritual of the Green Grove" = [1000, 20]
+	"Interdiction Ritual" = [1000, 1]
+	"Ritual of Containment" = [2000, 1]
+	"Ritual of Binding" = [5000, 0]
+	"Ritual of Unbinding" = [30000, 0]
+	"Ritual of the High Jump" = [1000, 5]
+	"Ritual of Magnetism" = [5000, 50]
+	"Ritual of the Crusher" = [2500, 7]
+	"Ritual of Speed" = [1000, 5]
+	"Ritual of the Shepherd" = [10000, 2]
+	"Well of Suffering" = [50000, 2]
+	"Ritual of Regeneration" = [25000, 20]
+	"Ritual of the Feathered Knife" = [50000, 20]
+	"Call of the Zephyr" = [25000, 5]
+	"Reap of the Harvest Moon" = [20000, 20]
+	"Ward of Sacrosanctity" = [150000, 15]
+	"Veil of Evil" = [150000, 20]
+	"Requiem of the Satiated Stomach" = [100000, 100]
+	"Dome of Suppression" = [10000, 2]
+	"Ballad of Alchemy" = [20000, 10]
+	"Aura of Expulsion" = [1000000, 1000]
+	"Focus of the Ellipsoid" = [25000, 0]
+	"Song of Evaporation" = [20000, 0]
+	"Rhythm of the Beating Anvil" = [15000, 10]
+	"Orchestra of the Phantom Hands" = [10000, 0]
+	"Ritual of the Feathered Earth" = [100000, 0]
+	"Gaia's Transformation" = [1000000, 0]
+	"Reverence of the Condor" = [1000000, 0]
+	"Mark of the Falling Tower" = [1000000, 0]
+	"Cry of the Eternal Soul" = [2000000, 0]
+	"Blood of the New Moon" = [10000, 0]
+	"Convocation of the Damned" = [15000000, 0]
+	"Symmetry of the Omega" = [15000000, 0]
+	"Duet of the Fused Souls" = [15000000, 5000]
+	# Default: 5000
+	# Range: > 0
+	"[Weak Ritual] Night" = 5000
+	# Default: 5000
+	# Range: > 0
+	"[Weak Ritual] Resistance" = 5000
+	# Default: 5000
+	# Range: > 0
+	"[Weak Ritual] Thunderstorm" = 5000
+	# Default: 5000
+	# Range: > 0
+	"[Weak Ritual] Zombie" = 5000

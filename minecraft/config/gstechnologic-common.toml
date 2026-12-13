@@ -1,0 +1,280 @@
+[cobblestone_generator]
+	#RF/FE consumed per tick while the generator produces cobblestone
+	# Default: 15000
+	# Range: > 0
+	energyPerTick = 15000
+	#Cobblestone produced per tick WITHOUT upgrades (x16 with 15 speed upgrades = 64/t)
+	# Default: 4
+	# Range: 1 ~ 1728
+	baseItemsPerTick = 4
+	#Internal energy buffer, in RF/FE
+	# Default: 1000000
+	# Range: > 1000
+	energyCapacity = 1000000
+	#Max RF/FE accepted per tick (from any side)
+	# Default: 1000000
+	# Range: > 1
+	maxInput = 1000000
+
+[energy_generator]
+	#RF/FE generated per tick (no fuel needed)
+	# Default: 20000
+	# Range: > 1
+	generation = 20000
+	#Internal energy buffer, in RF/FE
+	# Default: 2000000
+	# Range: > 1000
+	energyCapacity = 2000000
+	#Max RF/FE pushed into EACH neighbouring block per tick (all 6 sides)
+	# Default: 100000
+	# Range: > 1
+	transferPerSide = 100000
+
+[molecular_farm]
+	#Internal energy buffer, in RF/FE. Speed and usage are set per recipe (data/*/recipe/molecular_farm/*.json)
+	# Default: 500000
+	# Range: > 1000
+	energyCapacity = 500000
+	#Max RF/FE accepted per tick (from any side)
+	# Default: 500000
+	# Range: > 1
+	maxInput = 500000
+
+[molecular_transformer]
+	#Internal energy buffer, in RF/FE. Speed and usage are set per recipe (data/*/recipe/molecular_transformer/*.json)
+	# Default: 4000000
+	# Range: > 1000
+	energyCapacity = 4000000
+	#Max RF/FE accepted per tick (from any side)
+	# Default: 2000000
+	# Range: > 1
+	maxInput = 2000000
+
+[upgrades]
+	#Speed added by each speed upgrade (1.0 = +100%). Energy use per tick grows by the same factor.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	speedBonusPerUpgrade = 1.0
+	#Energy use removed by each energy upgrade (0.03 = -3%, 15 upgrades = -45%)
+	# Default: 0.03
+	# Range: 0.0 ~ 0.0625
+	energySavingPerUpgrade = 0.03
+
+[soul_cage]
+	#Ticks per harvest of the caged soul WITHOUT speed upgrades (100 = 5 s; 15 speed upgrades = x16)
+	# Default: 100
+	# Range: 1 ~ 72000
+	ticksPerHarvest = 100
+	#RF/FE per tick for any soul; the total is baseEnergyPerTick + energyPerHealthPoint * mob max health
+	# Default: 4000
+	# Range: > 0
+	baseEnergyPerTick = 4000
+	#Extra RF/FE per tick for each max-health point of the mob (zombie 20 HP, wither 300 HP)
+	# Default: 200
+	# Range: 0 ~ 1000000
+	energyPerHealthPoint = 200
+	#Internal energy buffer, in RF/FE
+	# Default: 4000000
+	# Range: > 1000
+	energyCapacity = 4000000
+	#Max RF/FE accepted per tick (from any side)
+	# Default: 2000000
+	# Range: > 1
+	maxInput = 2000000
+	#Mobs whose souls the cage refuses, e.g. ["minecraft:wither"]
+	blacklist = []
+	#Advanced Soul Cage: harvest speed multiplier (stacks with speed upgrades; energy per tick grows with it)
+	# Default: 4
+	# Range: 1 ~ 1000
+	advancedSpeed = 4
+	#Advanced Soul Cage: loot table rolls per harvest
+	# Default: 2
+	# Range: 1 ~ 64
+	advancedLootRolls = 2
+	#Advanced Soul Cage: internal energy buffer, in RF/FE
+	# Default: 16000000
+	# Range: > 1000
+	advancedEnergyCapacity = 16000000
+	#Advanced Soul Cage: max RF/FE accepted per tick
+	# Default: 8000000
+	# Range: > 1
+	advancedMaxInput = 8000000
+
+[wind_generator]
+	#RF/FE generated per tick by the Wind Generator (6000 RF = 1500 EU at 4 RF per EU)
+	# Default: 6000
+	# Range: > 1
+	generation = 6000
+	#Internal energy buffer, in RF/FE
+	# Default: 1000000
+	# Range: > 1000
+	energyCapacity = 1000000
+	#Max RF/FE pushed into EACH neighbouring block per tick (all 6 sides)
+	# Default: 50000
+	# Range: > 1
+	transferPerSide = 50000
+
+[advanced_wind_generator]
+	#RF/FE generated per tick (56000 RF = 14000 EU)
+	# Default: 56000
+	# Range: > 1
+	generation = 56000
+	# Default: 4000000
+	# Range: > 1000
+	energyCapacity = 4000000
+	#Max RF/FE pushed into EACH neighbouring block per tick
+	# Default: 200000
+	# Range: > 1
+	transferPerSide = 200000
+
+[elite_wind_generator]
+	#RF/FE generated per tick (92000 RF = 23000 EU)
+	# Default: 92000
+	# Range: > 1
+	generation = 92000
+	# Default: 8000000
+	# Range: > 1000
+	energyCapacity = 8000000
+	#Max RF/FE pushed into EACH neighbouring block per tick
+	# Default: 400000
+	# Range: > 1
+	transferPerSide = 400000
+
+[ultimate_wind_generator]
+	#RF/FE generated per tick by the formed multiblock (528000 RF = 132000 EU)
+	# Default: 528000
+	# Range: > 1
+	generation = 528000
+	# Default: 50000000
+	# Range: > 1000
+	energyCapacity = 50000000
+	#Max RF/FE pushed into EACH neighbouring block per tick
+	# Default: 2000000
+	# Range: > 1
+	transferPerSide = 2000000
+
+[energy_storage]
+	#RF/FE the formed Energy Storage multiblock holds (2.6 billion by default)
+	# Default: 2600000000
+	# Range: 1000 ~ 2305843009213693951
+	energyCapacity = 2600000000
+	#Max RF/FE per tick through each energy port (in: total accepted; out: pushed into each neighbour)
+	# Default: 50000000
+	# Range: > 1
+	portTransfer = 50000000
+
+[industrial_machines]
+	#Ticks per operation in each of the 15 lanes WITHOUT speed upgrades (Mekanism machines: 200)
+	#Industrial Crusher, Smelter, Osmium Compressor and Enrichment Chamber
+	# Default: 100
+	# Range: 1 ~ 72000
+	ticksPerOperation = 100
+	#RF/FE per tick for each working lane, before upgrades
+	# Default: 40
+	# Range: 0 ~ 1000000
+	energyPerLane = 40
+	#Internal energy buffer, in RF/FE
+	# Default: 2000000
+	# Range: > 1000
+	energyCapacity = 2000000
+	#Max RF/FE accepted per tick (from any side)
+	# Default: 500000
+	# Range: > 1
+	maxInput = 500000
+
+[advanced_molecular_assembler]
+	#Crafts the Advanced Molecular Assembler (AE2) works on at the same time
+	# Default: 16
+	# Range: 1 ~ 1024
+	parallelCrafts = 16
+	#Ticks per craft WITHOUT speed upgrades (15 speed upgrades = x16)
+	# Default: 10
+	# Range: 1 ~ 1200
+	ticksPerCraft = 10
+	#Energy per tick for each craft in progress, before upgrades, in RF (taken from the ME network as AE: 2 RF = 1 AE)
+	# Default: 20
+	# Range: 0 ~ 1000000
+	energyPerCraft = 20
+
+[golden_me_controller]
+	#Channels of an AE2 network that has a Golden ME Controller in it (AE2 channel modes):
+	#X2 / X3 / X4 = 2/3/4 times the channels on every cable and controller face (X4: dense 128, normal 32),
+	#INFINITE = no channel limit at all
+	channelMode = "X4"
+	#Energy the Golden ME Controller stores, in AE (AE2's controller: 8 000)
+	# Default: 1000000.0
+	# Range: 1.0 ~ 1.0E12
+	energyStorage = 1000000.0
+	#Idle drain in AE/t (AE2's controller: 3). -1 = by channel mode, the more channels the more it eats:
+	#X2 16, X3 32, X4 64, INFINITE 256 AE/t (1 AE = 2 RF)
+	# Default: -1.0
+	# Range: -1.0 ~ 100000.0
+	idleDrain = -1.0
+
+[industrial_inscriber]
+	#Ticks per press of the Industrial Inscriber WITHOUT speed upgrades; one press handles a whole stack
+	#(AE2's inscriber: 1 item in about 5 s)
+	# Default: 40
+	# Range: 1 ~ 1200
+	ticksPerPress = 40
+	#Items one press works on at once (up to the stack in the middle slot)
+	# Default: 64
+	# Range: 1 ~ 64
+	itemsPerPress = 64
+	#RF/FE per tick while pressing, before upgrades
+	# Default: 160
+	# Range: 0 ~ 1000000
+	energyPerTick = 160
+	#Internal energy buffer, in RF/FE
+	# Default: 500000
+	# Range: > 1000
+	energyCapacity = 500000
+
+[powerful_smelter]
+	#Energy buffer of the Powerful Smelting Mechanism (energy enters through its energy port)
+	# Default: 10000000
+	# Range: > 1000
+	energyCapacity = 10000000
+	#Max RF/FE per tick the energy port accepts
+	# Default: 1000000
+	# Range: > 1
+	maxInput = 1000000
+	#RF/FE per tick the heaters eat while heating or holding the heat
+	# Default: 20000
+	# Range: > 0
+	heatingUsage = 20000
+	#Top temperature, in °C. Recipes need a temperature up to this ("heat" in the recipe json)
+	# Default: 3000
+	# Range: 100 ~ 30000
+	maxHeat = 3000
+	#°C gained per tick while heating (3000 °C in ~40 s by default)
+	# Default: 3.75
+	# Range: 0.01 ~ 10000.0
+	heatPerTick = 3.75
+	#°C lost per tick when the heaters are off (no energy, no water, not formed)
+	# Default: 2.5
+	# Range: 0.01 ~ 10000.0
+	coolPerTick = 2.5
+	#Coolant tank, in mB (water enters through the coolant port)
+	# Default: 32000
+	# Range: > 1000
+	waterCapacity = 32000
+	#Water used per tick at top temperature, in mB (it scales with the temperature).
+	#Without water the heaters switch off and the furnace cools down
+	# Default: 10.0
+	# Range: 0.0 ~ 100000.0
+	waterPerTick = 10.0
+
+[energy_converter]
+	#RF/FE the Energy Converter item holds
+	# Default: 100000000
+	# Range: > 1000
+	energyCapacity = 100000000
+	#Max RF/FE per tick the converter accepts from a charger
+	# Default: 10000000
+	# Range: > 1
+	maxReceive = 10000000
+	#Max RF/FE per tick the converter gives to EACH chargeable item in the player's inventory
+	# Default: 1000000
+	# Range: > 1
+	transferPerItem = 1000000

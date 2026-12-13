@@ -1,0 +1,230 @@
+{
+  "categories": [
+    {
+      "id": "gq_machine_blocks",
+      "name": "GQ Tech",
+      "icon": "gstechnologic:advanced_molecular_assembler"
+    },
+    {
+      "id": "gq_magic",
+      "name": "GQ Magic",
+      "icon": "thaumcraft:tallow"
+    },
+    {
+      "id": "draconic",
+      "name": "Draconic",
+      "icon": "draconicevolution:dragon_heart"
+    },
+    {
+      "id": "food",
+      "name": "Food",
+      "icon": "occultism:demonic_meat"
+    },
+    {
+      "id": "blocks",
+      "name": "Blocks",
+      "icon": "minecraft:grass_block"
+    },
+    {
+      "id": "souls",
+      "name": "Souls",
+      "icon": "draconicevolution:mob_soul"
+    },
+    {
+      "id": "resource",
+      "name": "Resource",
+      "icon": "irons_spellbooks:arcane_ingot"
+    }
+  ],
+  "items": [
+    {
+      "id": "bricks",
+      "category": "blocks",
+      "item": "minecraft:bricks",
+      "count": 32,
+      "gears": 40,
+      "aether": 0,
+      "mode": "pack"
+    },
+    {
+      "id": "glass",
+      "category": "blocks",
+      "item": "minecraft:glass",
+      "count": 32,
+      "gears": 24,
+      "aether": 0,
+      "mode": "pack"
+    },
+    {
+      "id": "quartz",
+      "category": "blocks",
+      "item": "minecraft:quartz_block",
+      "count": 16,
+      "gears": 60,
+      "aether": 0,
+      "mode": "pack"
+    },
+    {
+      "id": "lanterns",
+      "category": "blocks",
+      "item": "minecraft:sea_lantern",
+      "count": 8,
+      "gears": 90,
+      "aether": 0,
+      "mode": "pack"
+    },
+    {
+      "id": "bread",
+      "category": "food",
+      "item": "minecraft:bread",
+      "count": 16,
+      "gears": 12,
+      "aether": 0,
+      "mode": "pack"
+    },
+    {
+      "id": "steak",
+      "category": "food",
+      "item": "minecraft:cooked_beef",
+      "count": 16,
+      "gears": 30,
+      "aether": 0,
+      "mode": "pack"
+    },
+    {
+      "id": "golden_apple",
+      "category": "food",
+      "item": "minecraft:golden_apple",
+      "count": 2,
+      "gears": 80,
+      "aether": 0,
+      "mode": "pack"
+    },
+    {
+      "id": "iron",
+      "category": "resource",
+      "item": "minecraft:iron_ingot",
+      "count": 16,
+      "gears": 80,
+      "aether": 0,
+      "mode": "pack"
+    },
+    {
+      "id": "gold",
+      "category": "resource",
+      "item": "minecraft:gold_ingot",
+      "count": 16,
+      "gears": 120,
+      "aether": 0,
+      "mode": "pack"
+    },
+    {
+      "id": "diamond",
+      "category": "resource",
+      "item": "minecraft:diamond",
+      "count": 4,
+      "gears": 260,
+      "aether": 0,
+      "mode": "pack"
+    },
+    {
+      "id": "redstone",
+      "category": "resource",
+      "item": "minecraft:redstone",
+      "count": 32,
+      "gears": 50,
+      "aether": 0,
+      "mode": "pack"
+    },
+    {
+      "id": "ender_pearl",
+      "category": "resource",
+      "item": "minecraft:ender_pearl",
+      "count": 4,
+      "gears": 0,
+      "aether": 6,
+      "mode": "pack"
+    },
+    {
+      "id": "netherite",
+      "category": "resource",
+      "item": "minecraft:netherite_ingot",
+      "count": 1,
+      "gears": 0,
+      "aether": 60,
+      "mode": "pack"
+    },
+    {
+      "id": "xp",
+      "category": "resource",
+      "item": "minecraft:experience_bottle",
+      "count": 16,
+      "gears": 150,
+      "aether": 4,
+      "mode": "pack"
+    },
+    {
+      "id": "advanced_molecular_assembl",
+      "category": "gq_machine_blocks",
+      "item": "gstechnologic:advanced_molecular_assembler",
+      "mode": "unit",
+      "count": 1,
+      "gears": 3999,
+      "aether": 570
+    },
+    {
+      "id": "draconium_core",
+      "category": "draconic",
+      "item": "draconicevolution:draconium_core",
+      "mode": "pack",
+      "count": 1,
+      "gears": 300,
+      "aether": 10
+    },
+    {
+      "id": "awakened_core",
+      "category": "draconic",
+      "item": "draconicevolution:awakened_core",
+      "mode": "pack",
+      "count": 1,
+      "gears": 2300,
+      "aether": 230
+    },
+    {
+      "id": "hydroangeas",
+      "category": "gq_magic",
+      "item": "botania:hydroangeas",
+      "mode": "pack",
+      "count": 1,
+      "gears": 130,
+      "aether": 5
+    },
+    {
+      "id": "endoflame",
+      "category": "gq_magic",
+      "item": "botania:endoflame",
+      "mode": "pack",
+      "count": 1,
+      "gears": 130,
+      "aether": 5
+    },
+    {
+      "id": "dandelifeon",
+      "category": "gq_magic",
+      "item": "botania:dandelifeon",
+      "mode": "pack",
+      "count": 1,
+      "gears": 230,
+      "aether": 20
+    },
+    {
+      "id": "goggles",
+      "category": "gq_magic",
+      "item": "thaumcraft:goggles",
+      "mode": "unit",
+      "count": 1,
+      "gears": 280,
+      "aether": 30
+    }
+  ]
+}

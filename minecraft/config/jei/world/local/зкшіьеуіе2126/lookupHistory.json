@@ -1,0 +1,22 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"gstechnologic:blueprint","components":"{\"gstechnologic:blueprint_target\":\"gstechnologic:ultimate_wind_generator\"}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"cataclysm:void_assault_shoulder_weapon"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"cataclysm:void_assault_shoulder_weapon","components":"{\"minecraft:enchantments\":{levels:{\"draconicevolution:reaper\":9}},\"minecraft:repair_cost\":3}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"gstechnologic:soul_cage"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"divinerpg:skythern_soul"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"divinerpg:wildwood_soul"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"divinerpg:apalachia_soul"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"divinerpg:mortum_soul"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"cyclic:crafting_bag"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"cyclic:crafting_stick"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"cyclic:workbench"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"mekanism:formulaic_assemblicator"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"forestry:worktable"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"neovitae:sanguine_crafter"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"draconicevolution:draconium_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"draconicevolution:draconium_core"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"draconicevolution:crafting_core"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"draconicevolution:reactor_core"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:oak_log"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]
