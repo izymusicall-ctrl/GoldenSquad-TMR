@@ -75,6 +75,26 @@ def instance_versions(instance: Path) -> tuple[str, str]:
     return versions["net.minecraft"], versions["net.neoforged"]
 
 
+# Port of the account API that the gsoptimizations mod runs next to the game
+# server (config/gsoptimizations/auth.json on the server, launcher_api.port).
+AUTH_PORT = 25566
+
+
+def auth_url(game: Path) -> str | None:
+    """The launcher logs players in at the server the pack's main menu joins:
+    the host of [server] address in config/gsoptimizations-client.toml."""
+    config = game / "config" / "gsoptimizations-client.toml"
+    if not config.is_file():
+        return None
+    for line in config.read_text(encoding="utf-8").splitlines():
+        key, _, value = line.strip().partition("=")
+        if key.strip() == "address":
+            address = value.strip().strip('"')
+            host = address.rsplit(":", 1)[0] if address.count(":") == 1 else address
+            return f"http://{host}:{AUTH_PORT}" if host else None
+    return None
+
+
 def make_pack(game: Path | None = None) -> str:
     """Brings minecraft/ and pack.json in line with `game` (the Prism instance's
     game folder by default) and returns a summary."""
@@ -111,6 +131,9 @@ def make_pack(game: Path | None = None) -> str:
         "mirror": MIRROR,
         "files": files,
     }
+    auth = auth_url(game)
+    if auth:
+        pack["auth"] = auth
     (ROOT / "pack.json").write_text(json.dumps(pack, indent=2, ensure_ascii=False) + "\n")
     total = sum(f["size"] for f in files)
     return f"{len(files)} files, {total / 1024 / 1024:.0f} MB, Minecraft {minecraft}, NeoForge {neoforge}"
