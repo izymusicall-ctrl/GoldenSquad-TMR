@@ -293,6 +293,11 @@
       "sha1": "56a92ca535021e7ebcc55c51617500d708416ca0"
     },
     {
+      "path": "mods/gsentity-0.1.0.jar",
+      "size": 354911,
+      "sha1": "60492b1d61083e6916a76a77db51e269240c1b04"
+    },
+    {
       "path": "mods/gsoptimizations-0.1.0.jar",
       "size": 16314109,
       "sha1": "dd58e2c171f94855cf49cc10abc634218bcd4dff"
