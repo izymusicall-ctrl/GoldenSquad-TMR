@@ -299,13 +299,13 @@
     },
     {
       "path": "mods/gsentity-0.1.0.jar",
-      "size": 8514528,
-      "sha1": "b1d8e03cf3af15f629873f5b112e985652e5130a"
+      "size": 8533208,
+      "sha1": "b177f8abb7a785d7ee73e2082e4ceb342e5e895e"
     },
     {
       "path": "mods/gsoptimizations-0.1.0.jar",
-      "size": 17785828,
-      "sha1": "822a99eca5b2398fd0c4e85befe6df1dc8b60b5c"
+      "size": 17785824,
+      "sha1": "34b08372e4d8d49f03b8a1da2c2e6078d0e4917b"
     },
     {
       "path": "mods/gstechnologic-0.1.0.jar",
