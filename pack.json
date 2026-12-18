@@ -293,6 +293,11 @@
       "sha1": "56a92ca535021e7ebcc55c51617500d708416ca0"
     },
     {
+      "path": "mods/gsdecoring-0.1.0.jar",
+      "size": 654417,
+      "sha1": "4fb929a5fd26996c52b20445827ce2c55cd2a6f7"
+    },
+    {
       "path": "mods/gsentity-0.1.0.jar",
       "size": 8514528,
       "sha1": "b1d8e03cf3af15f629873f5b112e985652e5130a"
