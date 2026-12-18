@@ -80,19 +80,28 @@ def instance_versions(instance: Path) -> tuple[str, str]:
 AUTH_PORT = 25566
 
 
-def auth_url(game: Path) -> str | None:
-    """The launcher logs players in at the server the pack's main menu joins:
-    the host of [server] address in config/gsoptimizations-client.toml."""
+# Hosts that only mean "this computer": a pack that names one has no fixed
+# server, so the launcher looks for it on the local network instead.
+LOCAL_HOSTS = {"localhost", "127.0.0.1", "::1", "0.0.0.0", ""}
+
+
+def account_server(game: Path) -> dict:
+    """Where the launcher logs players in: the server the pack's main menu
+    joins, the host of [server] address in config/gsoptimizations-client.toml.
+    Returns {"auth": url} for a real host, {"discover": port} for a local one
+    (the launcher broadcasts on the LAN and the mod answers), {} without the mod."""
     config = game / "config" / "gsoptimizations-client.toml"
     if not config.is_file():
-        return None
+        return {}
     for line in config.read_text(encoding="utf-8").splitlines():
         key, _, value = line.strip().partition("=")
         if key.strip() == "address":
             address = value.strip().strip('"')
             host = address.rsplit(":", 1)[0] if address.count(":") == 1 else address
-            return f"http://{host}:{AUTH_PORT}" if host else None
-    return None
+            if host.lower() in LOCAL_HOSTS:
+                return {"discover": AUTH_PORT}
+            return {"auth": f"http://{host}:{AUTH_PORT}"}
+    return {}
 
 
 def make_pack(game: Path | None = None) -> str:
@@ -131,9 +140,7 @@ def make_pack(game: Path | None = None) -> str:
         "mirror": MIRROR,
         "files": files,
     }
-    auth = auth_url(game)
-    if auth:
-        pack["auth"] = auth
+    pack.update(account_server(game))
     (ROOT / "pack.json").write_text(json.dumps(pack, indent=2, ensure_ascii=False) + "\n")
     total = sum(f["size"] for f in files)
     return f"{len(files)} files, {total / 1024 / 1024:.0f} MB, Minecraft {minecraft}, NeoForge {neoforge}"

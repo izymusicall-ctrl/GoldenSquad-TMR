@@ -1898,5 +1898,5 @@
       "sha1": "05ec115c372985dc9f77dd2513933aa8e90eba61"
     }
   ],
-  "auth": "http://localhost:25566"
+  "discover": 25566
 }

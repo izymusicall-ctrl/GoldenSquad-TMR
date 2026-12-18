@@ -12,6 +12,7 @@ the next time they press Play.
 The log is autopublish.log beside this file.
 """
 import fcntl
+import importlib
 import logging
 import os
 import subprocess
@@ -73,6 +74,8 @@ def commit_message() -> str:
 
 
 def commit() -> None:
+    # Picks up edits to make_pack.py without restarting the watcher.
+    importlib.reload(make_pack)
     summary = make_pack.make_pack()
     git("add", "-A", "minecraft", "pack.json")
     if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=make_pack.ROOT).returncode == 0:
